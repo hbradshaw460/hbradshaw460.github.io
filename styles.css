@@ -252,3 +252,8 @@ main,.section,.footer{overflow-x:clip}
 .beyond-badge{margin-top:36px}
 @media (max-width:1100px){.beyond-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.beyond-grid{grid-template-columns:1fr}}
+
+
+/* Local editorial additions — patent pending footnote and sample CDA notice */
+.patent-note{font-size:13px;color:var(--muted);margin-top:28px;max-width:70ch}
+.cda-note{max-width:56ch;margin-top:20px}
