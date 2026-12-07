@@ -257,3 +257,27 @@ main,.section,.footer{overflow-x:clip}
 /* Local editorial additions — patent pending footnote and sample CDA notice */
 .patent-note{font-size:13px;color:var(--muted);margin-top:28px;max-width:70ch}
 .cda-note{max-width:56ch;margin-top:20px}
+
+/* BARRIER FILM CARD */
+.plat-barrier{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.plat-barrier h3{font-size:clamp(26px,3vw,40px);margin-bottom:16px}
+.barrier-points{list-style:none;display:grid;gap:12px}
+.barrier-points li{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(138,216,223,.04);display:grid;gap:4px}
+.barrier-points b{font-family:var(--display);font-weight:600;color:var(--cream);font-size:17px}
+.barrier-points small{color:var(--muted);font-size:14px}
+@media (max-width:960px){.plat-barrier{grid-template-columns:1fr}}
+
+/* HOW IT FITS TOGETHER */
+.fit{background:radial-gradient(70% 60% at 50% 0%,rgba(67,191,203,.10),transparent 70%)}
+.fit-lede{max-width:64ch;margin:0 auto 8px}
+.fit-core{position:relative;max-width:560px;margin:48px auto 0;text-align:center;border:1px solid var(--teal);border-radius:20px;padding:28px 32px;background:radial-gradient(90% 140% at 50% 0%,rgba(67,191,203,.18),transparent 70%),var(--surface);box-shadow:0 0 40px rgba(67,191,203,.15)}
+.fit-core h3{font-size:clamp(22px,2.4vw,30px);margin:6px 0 8px}
+.fit-core p{color:var(--muted)}
+.fit-core::after{content:'';position:absolute;left:50%;top:100%;width:1px;height:32px;background:linear-gradient(var(--teal),transparent)}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.fit-card{position:relative;border:1px solid var(--line);border-radius:20px;padding:28px;background:linear-gradient(180deg,var(--card),var(--surface))}
+.fit-card h3{font-size:20px;margin:8px 0 10px}
+.fit-card p{color:var(--muted);font-size:15px}
+.fit-tag{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+.fit-close{max-width:64ch;margin:36px auto 0}
+@media (max-width:960px){.fit-grid{grid-template-columns:1fr}.fit-core::after{height:20px}}
