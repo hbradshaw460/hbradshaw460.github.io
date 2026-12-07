@@ -59,6 +59,25 @@ function stopAuto(){ clearInterval(auto); auto=null; }
 /* ---------- Nav state ---------- */
 const nav = document.querySelector('.nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled', scrollY>40),{passive:true});
+const navToggle = document.getElementById('nav-toggle');
+const primaryNav = document.getElementById('primary-nav');
+if(navToggle && primaryNav){
+  const setMenu = open => {
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+    primaryNav.classList.toggle('is-open', open);
+  };
+  navToggle.addEventListener('click', e => {
+    e.stopPropagation();
+    setMenu(navToggle.getAttribute('aria-expanded') !== 'true');
+  });
+  primaryNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+  addEventListener('click', e => {
+    if(navToggle.getAttribute('aria-expanded') !== 'true') return;
+    if(!nav.contains(e.target)) setMenu(false);
+  });
+}
 
 /* ---------- Reveal + counters ---------- */
 const io = new IntersectionObserver(es=>{

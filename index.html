@@ -19,7 +19,10 @@
     <img src="assets/tpt_logo.png" alt="TPT — Transition Polymers Technologies" class="brand-mark">
     <span class="brand-sub">Transition Polymers<br>Technologies</span>
   </a>
-  <nav aria-label="Primary">
+  <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+    <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+  <nav aria-label="Primary" id="primary-nav">
     <a href="#platforms">Platforms</a>
     <a href="#applications">Applications</a>
     <a href="#properties">Properties</a>
@@ -36,6 +39,7 @@
     <p class="kicker"><span class="dot"></span><span id="typed">SYSTEM STATUS // PRE-LAUNCH // COMMERCIAL AVAILABILITY COMING SOON</span></p>
     <h1>What if one additive could make every polymer <span class="glow">smarter, safer and lighter?</span></h1>
     <p class="lede">Graphatex graphene compounds and masterbatches.* Conductive textiles.* Non-halogenated flame retardants.* Barrier films for biocontainers.* One platform, American made and engineered by TPT.</p>
+    <p class="patent-note">* Patent pending.</p>
     <div class="hero-ctas">
       <a href="#platforms" class="btn btn-primary">See what's coming</a>
       <a href="#contact" class="btn btn-ghost">Reserve early access</a>
@@ -126,18 +130,18 @@
         <li><b>Polyolefin-based</b><small>Recyclability-friendly film construction</small></li>
       </ul>
     </article>
-    <article class="plat plat-roadmap reveal">
-      <div class="rm-copy">
-        <span class="badge badge-amber"><span class="dot dot-amber"></span>In development // Coming 2027</span>
-        <h3>Graphatex for Polyester &amp; Nylon</h3>
-        <p>Next on the roadmap: bringing Graphatex performance to polyester (PET) and nylon (PA) fibers, yarns and compounds.</p>
-      </div>
-      <div class="rm-chips" aria-hidden="true">
-        <span>PET</span><span>PA</span><span>2027</span>
-      </div>
-    </article>
   </div>
   <p class="center patent-note">* Patent pending.</p>
+  <article class="plat plat-roadmap reveal">
+    <div class="rm-copy">
+      <span class="badge badge-amber"><span class="dot dot-amber"></span>In development // Coming 2027</span>
+      <h3>Graphatex for Polyester &amp; Nylon</h3>
+      <p>Next on the roadmap: bringing Graphatex performance to polyester (PET) and nylon (PA) fibers, yarns and compounds.</p>
+    </div>
+    <div class="rm-chips" aria-hidden="true">
+      <span>PET</span><span>PA</span><span>2027</span>
+    </div>
+  </article>
 </section>
 
 <!-- PLATFORM -->
@@ -163,7 +167,7 @@
 <section class="section video-sec" id="video">
   <p class="label center reveal">04 // Graphene, explained</p>
   <h2 class="center reveal">What graphene is, and why it matters for polymers.</h2>
-  <p class="center muted video-lede reveal">A short technical introduction to graphene: what it is, its headline properties, and why ultra-low loadings matter for polymer compounds, masterbatches, conductive yarns and non-halogenated flame retardants.</p>
+  <p class="center muted video-lede reveal">Watch for what graphene is, and why it changes the polymers it touches. How that know-how becomes the Graphatex platform is in 03 // How it fits together, just above.</p>
   <div class="video-frame">
     <video class="video-player" controls playsinline preload="metadata" poster="assets/video/graphene-explained-poster.jpg" width="1920" height="1080" aria-label="Graphene, explained: a short technical introduction from TPT">
       <source src="assets/video/graphene-explained.mp4" type="video/mp4">
@@ -201,6 +205,7 @@
   <div class="bleed-copy reveal">
     <p class="label">Conductive textiles*</p>
     <p class="bleed-quote">Fabrics that carry current. Yarns that sense. Bags that won't spark.</p>
+    <p class="patent-note">* Patent pending.</p>
   </div>
 </section>
 
