@@ -9,6 +9,7 @@
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="age-gate.css">
 <link rel="icon" href="assets/favicon.png">
 </head>
 <body>
@@ -311,6 +312,14 @@
   <p class="foot-small">© 2026 Preferred Polymers and Services, LLC dba Transition Polymers Technologies (TPT). Georgia, USA. Graphatex products are not yet commercially available.</p>
 </footer>
 
+<!-- SOFT SITE MUSIC (staged) -->
+<audio data-site-music loop preload="none" src="audio/site-music.mp3"></audio>
+<button type="button" class="music-toggle" id="music-toggle" aria-pressed="false" aria-label="Mute site music" title="Site music">
+  <svg class="mt-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="mt-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+</button>
+
 <script src="app.js"></script>
+<script src="site-music.js"></script>
 </body>
 </html>
