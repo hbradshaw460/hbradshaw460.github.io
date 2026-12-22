@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fun Stuff | TPT</title>
+<!-- Gate check: visitors who did not pass the age gate are sent back to the home page. -->
+<script>
+(function(){var ok=false;try{ok=sessionStorage.getItem("tptGalleryAccess")==="granted";}catch(e){}if(!ok){location.replace("index.html");}})();
+</script>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="age-gate.css">
+<link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav scrolled">
+  <a class="brand" href="index.html" aria-label="TPT home">
+    <img src="assets/tpt_logo.png" alt="TPT — Transition Polymers Technologies" class="brand-mark">
+    <span class="brand-sub">Transition Polymers<br>Technologies</span>
+  </a>
+</header>
+
+<main class="gal-main">
+  <div class="gal-head">
+    <p class="label center">Just for fun</p>
+    <h1>Fun <span class="glow" style="color:var(--teal)">stuff</span></h1>
+    <p>A lighthearted corner of the site. The cartoons are live, so click one to play it.</p>
+  </div>
+
+  <!--
+    GALLERY ITEMS
+    To add a cartoon, drop the image into images/gallery/ and add an entry
+    to the GALLERY_ITEMS list in gallery.js, e.g.
+      { src: "images/gallery/cartoon-01.jpg", alt: "Short description", caption: "Optional caption" }
+    Entries with no src show a "Cartoon coming soon" placeholder tile.
+  -->
+  <div class="gal-grid" id="gal-grid"></div>
+
+  <p class="gal-back"><a href="index.html">&larr; Back to home</a></p>
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Cartoon viewer">
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close">&times;</button>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">&#8249;</button>
+  <div class="lb-stage" id="lb-stage"></div>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next">&#8250;</button>
+</div>
+
+<footer class="footer">
+  <img src="assets/tpt_logo.png" alt="TPT — Transition Polymers Technologies" class="foot-tpt">
+  <img src="assets/graphatex_wordmark.png" alt="Graphatex — Building Better Worlds" class="foot-gx">
+  <p class="foot-line">American Made and Engineered Graphatex Technology… Building better products, a better future, a better world.</p>
+  <p class="foot-small">© 2026 Preferred Polymers and Services, LLC dba Transition Polymers Technologies (TPT). Georgia, USA. Graphatex products are not yet commercially available.</p>
+</footer>
+
+<!-- SOFT SITE MUSIC toggle (vault stays silent; the choice is remembered) -->
+<button type="button" class="music-toggle" id="music-toggle" aria-pressed="false" aria-label="Mute site music" title="Site music">
+  <svg class="mt-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="mt-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+</button>
+
+<script src="gallery.js"></script>
+<script src="site-music.js"></script>
+</body>
+</html>

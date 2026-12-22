@@ -305,6 +305,37 @@
 </section>
 </main>
 
+<!-- AGE GATE (staged) -->
+<div class="age-gate-entry">
+  <button type="button" class="btn btn-ghost age-gate-open" id="age-gate-open" aria-haspopup="dialog">Enter at your own Risk</button>
+</div>
+<div class="ag-overlay" id="ag-overlay" hidden>
+  <div class="ag-modal" role="dialog" aria-modal="true" aria-labelledby="ag-title-age">
+    <button type="button" class="ag-close" id="ag-close" aria-label="Close">&times;</button>
+    <div class="ag-step" id="ag-step-age">
+      <p class="label center">Restricted area</p>
+      <h2 class="ag-title" id="ag-title-age">Are you 18 or older?</h2>
+      <div class="ag-actions">
+        <button type="button" class="btn btn-primary" id="ag-yes">Yes</button>
+        <button type="button" class="btn btn-ghost" id="ag-no">No</button>
+      </div>
+    </div>
+    <div class="ag-step" id="ag-step-code" hidden>
+      <p class="label center">Optional</p>
+      <h2 class="ag-title" id="ag-title-code">Have a passcode? Enter it here</h2>
+      <form id="ag-form" novalidate>
+        <label class="ag-sr" for="ag-code">Passcode (optional)</label>
+        <input class="ag-input" id="ag-code" name="code" type="password" autocomplete="off" placeholder="Passcode (optional)">
+        <p class="ag-msg" id="ag-msg" role="alert" hidden></p>
+        <p class="ag-hint">No passcode? Just press Continue.</p>
+        <div class="ag-actions">
+          <button type="submit" class="btn btn-primary">Continue</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
 <footer class="footer">
   <img src="assets/tpt_logo.png" alt="TPT — Transition Polymers Technologies" class="foot-tpt">
   <img src="assets/graphatex_wordmark.png" alt="Graphatex — Building Better Worlds" class="foot-gx">
@@ -321,5 +352,6 @@
 
 <script src="app.js"></script>
 <script src="site-music.js"></script>
+<script src="age-gate.js"></script>
 </body>
 </html>
